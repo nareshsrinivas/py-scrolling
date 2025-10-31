@@ -1,0 +1,64 @@
+{
+    "instagram_scroller_config": {
+      "web_settings": {
+        "headless": false,
+        "user_data_dir": "./chrome_profile",
+        "window_size": {
+          "width": 375,
+          "height": 812
+        },
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+      },
+      "mobile_settings": {
+        "android": {
+          "platform_name": "Android",
+          "device_name": "Android Device",
+          "app_package": "com.instagram.android",
+          "app_activity": "com.instagram.mainactivity.MainActivity",
+          "automation_name": "UiAutomator2",
+          "no_reset": true,
+          "appium_server": "http://localhost:4723/wd/hub"
+        },
+        "ios": {
+          "platform_name": "iOS",
+          "device_name": "iPhone",
+          "bundle_id": "com.burbn.instagram",
+          "automation_name": "XCUITest",
+          "no_reset": true,
+          "appium_server": "http://localhost:4723/wd/hub"
+        }
+      },
+      "scroll_settings": {
+        "max_scrolls": 20,
+        "delay_between_reels": 3.0,
+        "min_delay": 1.0,
+        "max_delay": 5.0,
+        "timeout": 30,
+        "retry_attempts": 3
+      },
+      "detection_settings": {
+        "video_completion_threshold": 0.9,
+        "progress_check_interval": 0.5,
+        "fallback_duration": 15
+      },
+      "logging": {
+        "level": "INFO",
+        "file": "instagram_scroller.log",
+        "max_file_size": "10MB",
+        "backup_count": 5
+      },
+      "analytics": {
+        "enabled": true,
+        "save_to_file": true,
+        "track_performance": true,
+        "export_format": "json"
+      },
+      "safety": {
+        "respect_rate_limits": true,
+        "human_like_behavior": true,
+        "random_delays": true,
+        "max_session_duration": 3600,
+        "cooldown_period": 300
+      }
+    }
+  }
